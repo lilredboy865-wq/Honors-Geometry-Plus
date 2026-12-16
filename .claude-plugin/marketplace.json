@@ -1,0 +1,11 @@
+{
+  "name": "geometry-teacher-marketplace",
+  "owner": { "name": "geometry-teacher" },
+  "plugins": [
+    {
+      "name": "geometry-teacher",
+      "source": "./",
+      "description": "Geometry study guides, proofs, diagrams and theorem list pages for 9th grade Honors Geometry."
+    }
+  ]
+}
